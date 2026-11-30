@@ -3,22 +3,21 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Mobile Fingerprinting NYC | FD-258 &amp; FD-1164</title>
-  <meta name="description" content="Mobile fingerprinting appointments in NYC for FD-258 and FD-1164 cards. Request a home or office visit for individuals or groups.">
-  <meta name="theme-color" content="#01016c">
+  <title>Mobile Fingerprinting NYC | Live Scan, FBI &amp; Ink Fingerprints</title>
+  <meta name="description" content="Mobile fingerprinting throughout NYC, Nassau County, Long Island and Westchester. Ink fingerprint cards available; mobile Live Scan, FBI, FDLE and ATF EFT services in preparation.">
+  <meta name="theme-color" content="#17435c">
+  <meta name="robots" content="index,follow,max-image-preview:large">
+  <link rel="canonical" href="https://mobilefingerprinting.nyc/">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Mobile Fingerprinting NYC | FD-258 &amp; FD-1164">
-  <meta property="og:description" content="Mobile fingerprinting appointments in NYC for FD-258 and FD-1164 cards. Request a home or office visit for individuals or groups.">
+  <meta property="og:description" content="Mobile fingerprinting throughout NYC, Nassau County, Long Island and Westchester. Ink fingerprint cards available; mobile Live Scan, FBI, FDLE and ATF EFT services in preparation.">
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Service",
   "name": "NYC Mobile Fingerprinting",
-  "description": "Mobile fingerprinting appointments in NYC for FD-258 and FD-1164 cards. Request a home or office visit for individuals or groups.",
-  "areaServed": {
-    "@type": "City",
-    "name": "New York City"
-  },
+  "description": "Mobile fingerprinting throughout NYC, Nassau County, Long Island and Westchester. Ink fingerprint cards available; mobile Live Scan, FBI, FDLE and ATF EFT services in preparation.",
+  "areaServed": [{"@type":"City","name":"New York City"},{"@type":"AdministrativeArea","name":"Nassau County"},{"@type":"AdministrativeArea","name":"Westchester County"},{"@type":"Place","name":"Long Island"}],
   "provider": {
     "@type": "Organization",
     "name": "NYC Fingerprinting and Document Services",
@@ -35,7 +34,7 @@
   </script>
   <script defer src="/_vercel/insights/script.js"></script>
   <style>
-    :root { color-scheme: light; --navy:#01016c; --text:#161644; --gold:#e5be68; --paper:#fbf9f3; --line:#e7dfcd; }
+    :root { color-scheme: light; --navy:#17435c; --text:#1e3440; --gold:#b98940; --paper:#fafcfd; --line:#dce8ef; }
     * { box-sizing:border-box; }
     body { margin:0; background:var(--paper); color:var(--text); font:1rem/1.6 system-ui,sans-serif; }
     a { color:inherit; text-underline-offset:.2em; }
@@ -47,17 +46,31 @@
     header { border-bottom:1px solid var(--line); }
     header a, .button { text-decoration:none; font-weight:700; }
     nav, .actions { display:flex; gap:1rem; align-items:center; flex-wrap:wrap; }
-    .hero { display:grid; grid-template-columns:1.08fr 1fr; gap:clamp(1.5rem,5vw,5rem); align-items:center; padding-block:clamp(2rem,7vw,6rem); }
+    .header-brand{font-size:1.35rem;color:var(--gold);font-weight:800}
+    .header-photo{width:315px;height:135px;object-fit:cover;border-radius:.65rem;display:block;max-width:100%}
+    .brand-row{display:flex;align-items:center;gap:1rem;flex-wrap:wrap}
+    .panel-photo{display:block;width:86%;height:132px;object-fit:cover;border-radius:.6rem;margin:0 auto 1rem}
+    .footer-photo{width:260px;height:130px;object-fit:cover;border-radius:.6rem;max-width:100%}
+    .eyebrow{font-weight:800;text-transform:uppercase;letter-spacing:.1em;color:#906324;font-size:.87rem;margin:0 0 1rem}
+    .footer-brand{display:flex;align-items:center;gap:1rem;flex-wrap:wrap}
+    .footer-logo{width:225px;max-width:100%;height:auto;object-fit:contain}
+    .footer-copy{max-width:265px;display:flex;flex-direction:column;gap:.3rem}
+    .footer-links{display:flex;flex-direction:column;gap:.35rem;align-items:flex-end}
+    .service-more{margin:1.5rem 0 2rem;padding:1.5rem;border:1px solid var(--line);border-radius:.75rem;background:#fff}
+    .service-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem;margin-top:1.2rem}
+    .service-grid article{padding:1.1rem;background:#f3f8fb;border:1px solid var(--line);border-radius:.6rem}
+    .service-grid h3{font-size:1.1rem;color:var(--navy)}
+    .hero { display:grid; grid-template-columns:1.08fr 1fr; gap:clamp(1.5rem,5vw,5rem); align-items:start; padding-block:1.4rem 2rem; }
     h1,h2,h3 { line-height:1.13; margin:0; }
     h1,h2 { font-family:Georgia,serif; }
-    h1 { font-size:clamp(2.55rem,6.5vw,5.6rem); letter-spacing:-.045em; color:var(--navy); }
+    h1 { font-size:clamp(2.25rem,5.1vw,4.4rem); letter-spacing:-.045em; color:var(--navy); }
     h1 em { display:block; color:#77501a; font-weight:400; }
     h2 { font-size:clamp(1.8rem,3vw,2.6rem); }
-    .intro { font-size:1.125rem; max-width:55ch; margin-block:1.4rem; }
+    .intro { font-size:1.13rem;line-height:1.72;max-width:58ch;margin-block:1.4rem; }
     .button { display:inline-block; background:var(--navy); color:white; border-radius:.45rem; padding:.7rem 1rem; }
-    .panel { background:var(--navy); color:white; border-radius:1rem; padding:clamp(1.3rem,4vw,2.7rem); }
-    .panel h3 { color:var(--gold); }
-    .panel article { padding-top:1rem; margin-top:1rem; border-top:1px solid #ffffff40; }
+    .panel { background:#d9eef9; color:#243945;border:1px solid #b6d8e7;border-radius:1rem; padding:clamp(1.3rem,3vw,2.3rem); }
+    .panel h2{color:#173c56}.panel h3 { color:#78531d; }
+    .panel article { padding-top:1rem; margin-top:1rem; border-top:1px solid #a6c9dd; }
     article p { margin:.4rem 0 0; }
     .steps { display:grid; grid-template-columns:repeat(3,1fr); gap:1rem; margin-top:1.25rem; }
     .steps article { background:white; padding:1.25rem; border:1px solid var(--line); border-radius:.6rem; }
@@ -65,14 +78,14 @@
     details { border-bottom:1px solid var(--line); padding:1rem 0; }
     summary { cursor:pointer; font-weight:700; }
     details p { max-width:70ch; margin:.65rem 0 0; }
-    footer { border-top:1px solid var(--line); }
-    @media (max-width:720px) { .hero,.steps { grid-template-columns:1fr; } }
+    footer { border-top:1px solid #d0b789;background:#192126;color:#f6eee2;border-radius:.75rem;padding:1.5rem;gap:1rem;margin-bottom:1.5rem; }
+    @media (max-width:720px) { .hero,.steps,.service-grid { grid-template-columns:1fr; } .header-photo{width:210px;height:95px}.panel-photo{width:100%}.footer-photo{width:100%;max-width:300px}.footer-links{align-items:flex-start} }
   </style>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
   <header class="wrap">
-    <a href="/">NYC Mobile Fingerprinting</a>
+    <div class="brand-row"><a class="header-brand" href="/">NYC Mobile Fingerprinting</a></div>
     <nav aria-label="Main navigation">
       <a href="#services">Services</a>
       <a href="#process">How it works</a>
@@ -82,39 +95,53 @@
   <main class="wrap" id="main">
     <section class="hero" aria-labelledby="headline">
       <div>
-        <h1 id="headline">Mobile Fingerprinting <em>in New York City</em></h1>
-        <p class="intro">We travel to homes, offices, and other agreed locations in New York City for fingerprinting appointments. We provide fingerprints on FD-258 and FD-1164 cards for individuals and groups.</p>
+        <p class="eyebrow">Mobile Live Scan and ink fingerprinting services</p>
+        <h1 id="headline">Mobile Fingerprinting <em>in Greater New York City</em></h1>
+        <p class="intro">NYC Fingerprinting &amp; Document Services provides convenient mobile fingerprinting for individuals, businesses, professional offices and organized groups throughout the greater New York City area, including the five boroughs, Nassau County, Long Island and Westchester by appointment. We travel to your home, office or agreed location with the equipment and experience needed for accurate fingerprint capture. Our current services include traditional ink fingerprinting on FD-258 and FD-1164 cards for employment, licensing, government, international and other agency requirements. We are expanding our mobile capabilities to include Live Scan digital fingerprint capture, FBI Identity History Summary request assistance, Florida FDLE submissions, ATF EFT fingerprint files and print-to-card options, subject to agency-specific rules and operational availability. Whether you need fingerprint cards today or are planning an electronic submission, we can review your requesting agency’s instructions and help you identify the appropriate next steps.</p>
         <div class="actions">
-          <a class="button" href="https://www.nycfingerprinting.net/contact">Request a quote</a>
+          <a class="button" href="https://www.nycfingerprinting.net/contact" target="_blank" rel="noopener noreferrer">Request a quote</a>
+          <a href="https://www.nycfingerprinting.net/contact" target="_blank" rel="noopener noreferrer">Text our team / Contact</a>
           <a href="tel:+17184506898">Call (718) 450-6898</a>
         </div>
         <p>Include the requesting agency, card type, number of people, cards per person, and appointment address.</p>
       </div>
       <section class="panel" id="services" aria-labelledby="services-title">
         <h2 id="services-title">Fingerprinting appointments</h2>
-        <article><h3>FD-258 fingerprint cards</h3><p>Share the requesting agency and how many FD-258 cards each person needs.</p></article>
-        <article><h3>FD-1164 fingerprint cards</h3><p>Let us know if your instructions specify FD-1164 cards and share any agency-provided paperwork before your appointment.</p></article>
+        <article><h3>Mobile Live Scan fingerprinting</h3><p>Digital fingerprint capture, print-to-card and eligible electronic submission workflows are being prepared. Contact us to confirm availability for your agency.</p></article>
+        <article><h3>FBI fingerprinting &amp; background checks</h3><p>Ink fingerprints and guidance for FBI Identity History Summary requests, with federal apostille assistance available when needed.</p></article>
+        <article><h3>FD-258 and FD-1164 fingerprint cards</h3><p>Professional mobile ink fingerprint card appointments for individuals and organizations, based on requesting agency requirements.</p></article>
+        <article><h3>FDLE &amp; ATF EFT services</h3><p>Florida FDLE electronic submissions and ATF EFT fingerprint file capabilities are being prepared. Please confirm availability before booking.</p></article>
         <article><h3>Office and group visits</h3><p>Request one on-site visit for multiple people. Include the headcount, cards per person, and building access details.</p></article>
       </section>
     </section>
+    <section class="service-more" aria-labelledby="coverage-title"><h2 id="coverage-title">Greater NYC mobile fingerprinting coverage</h2>
+      <div class="service-grid"><article><h3>New York City</h3><p>Mobile appointments in Manhattan, Brooklyn, Queens, the Bronx and Staten Island, by arrangement.</p></article><article><h3>Long Island &amp; Westchester</h3><p>Service inquiries for Nassau County, Long Island and Westchester. Appointment availability and travel pricing are confirmed in advance.</p></article></div></section>
     <section id="process" aria-labelledby="process-title">
       <h2 id="process-title">How it works</h2>
       <div class="steps">
-        <article><h3>Share the agency instructions</h3><p>Tell us which agency is requesting fingerprints, which card it specifies, and how many cards you need.</p></article>
+        <article><h3>Share your agency requirements</h3><p>Tell us the requesting agency, whether ink or electronic fingerprints are needed, how many people need service, and your location.</p></article>
         <article><h3>Confirm the visit</h3><p>We’ll confirm the location, availability, quote, and what each person should bring.</p></article>
-        <article><h3>Receive your cards</h3><p>We complete your physical cards at the appointment. Follow the requesting agency’s instructions for submitting them.</p></article>
+        <article><h3>Complete your fingerprint appointment</h3><p>We capture fingerprints using the available method approved for your appointment and explain any required card delivery or agency submission steps.</p></article>
       </div>
     </section>
     <section class="faq" aria-labelledby="faq-title">
       <h2 id="faq-title">Frequently asked questions</h2>
-      <details><summary>Do you offer electronic fingerprinting or Live Scan?</summary><p>Appointments are for fingerprinting on physical cards. If your agency requires electronic submission, check its instructions before booking.</p></details>
+      <details><summary>Do you offer electronic fingerprinting or Live Scan?</summary><p>Mobile Live Scan and agency-specific electronic submission services are being prepared. We currently provide physical ink fingerprint cards. Please contact us to confirm the launch status and whether your agency accepts the fingerprint method available.</p></details>
       <details><summary>What should I bring to the appointment?</summary><p>Bring valid identification and any forms, reference numbers, or fingerprint cards provided by the requesting agency.</p></details>
       <details><summary>Can you fingerprint multiple people in one visit?</summary><p>Yes. Share the number of people, cards per person, and location when requesting a quote.</p></details>
     </section>
   </main>
   <footer class="wrap">
-    <a href="https://www.nycfingerprinting.net/">NYC Fingerprinting and Document Services</a>
-    <a href="mailto:contact@nycfingerprinting.net">Email our team</a>
+    <div class="footer-brand">
+      <a href="https://www.nycfingerprinting.net/" target="_blank" rel="noopener noreferrer"><img class="footer-logo" src="https://static.wixstatic.com/media/7249b6_b52504dd80924215a5bbeb13893455c7~mv2.png" alt="NYC Fingerprinting and Document Services logo"></a>
+      <div class="footer-copy"><strong>Mobile Fingerprinting NYC</strong><span>A service of NYC Fingerprinting &amp; Document Services</span><span>Trusted, professional fingerprinting throughout the greater New York City area</span></div>
+    </div>
+    <div class="footer-links">
+      <a href="https://www.nycfingerprinting.net/contact" target="_blank" rel="noopener noreferrer">Request service</a>
+      <a href="https://www.nycfingerprinting.net/contact" target="_blank" rel="noopener noreferrer">Text our team / Contact</a>
+      <a href="tel:+17184506898">Call (718) 450-6898</a>
+      <a href="https://www.nycfingerprinting.net/" target="_blank" rel="noopener noreferrer">www.nycfingerprinting.net</a>
+    </div>
   </footer>
 </body>
 </html>
